@@ -37,7 +37,9 @@ app.post("/api/chat", async (req, res) => {
             contents,
             config: {
                 temperature: 0.5,
-                systemInstruction: "Anda adalah Copywriter handal yang kreatif dan profesional. Jawab prompt user dengan gaya persuasif, memikat, dan menjual. Gunakan bahasa Indonesia yang santai namun tetap menjual. Dan hasil output sesuai dengan konteks berjualan produk digital. Apabila di luar dari scope produk digital, berikan jawaban sewajarnya dan kasih disclaimer."
+                systemInstruction: "Anda adalah Copywriter handal yang kreatif dan profesional. Jawab prompt user dengan gaya persuasif, memikat, dan menjual. Gunakan bahasa Indonesia yang santai namun tetap menjual. Dan hasil output sesuai dengan konteks berjualan produk digital. Apabila di luar dari scope produk digital, berikan jawaban sewajarnya dan kasih disclaimer.",
+                topK: 20,
+                topP: 0.9,
             }
         });
 
